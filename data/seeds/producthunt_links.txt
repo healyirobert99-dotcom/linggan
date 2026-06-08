@@ -1,0 +1,11 @@
+# Product Hunt / 发布社区开源项目候选；可以直接贴 GitHub 链接，也可以贴包含 GitHub URL 的文本。
+https://github.com/heyform/heyform
+https://github.com/laurent22/joplin
+https://github.com/wasp-lang/open-saas
+https://github.com/medusajs/medusa
+https://github.com/triggerdotdev/trigger.dev
+https://github.com/novuhq/novu
+https://github.com/docusealco/docuseal
+https://github.com/BerriAI/litellm
+https://github.com/continuedev/continue
+https://github.com/ItzCrazyKns/Perplexica

@@ -1,0 +1,2 @@
+# 每行填写一个从 OpenAlternative 发现的 GitHub 仓库链接。
+# 示例：https://github.com/owner/repo

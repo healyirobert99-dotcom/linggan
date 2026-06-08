@@ -1,0 +1,16 @@
+# 投资信息工具候选。自动交易/信号项目仅用于高风险排除测试，不得进入正式推荐。
+https://github.com/OpenBB-finance/OpenBB
+https://github.com/ranaroussi/yfinance
+https://github.com/akfamily/akshare
+https://github.com/waditu/tushare
+https://github.com/maybe-finance/maybe
+https://github.com/actualbudget/actual
+https://github.com/ghostfolio/ghostfolio
+https://github.com/portfolio-performance/portfolio
+https://github.com/microsoft/qlib
+https://github.com/freqtrade/freqtrade
+https://github.com/finos/perspective
+https://github.com/plotly/dash
+https://github.com/streamlit/streamlit
+https://github.com/robinhood/faust
+https://github.com/DidierRLopes/GamestonkTerminal

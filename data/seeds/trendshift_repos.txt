@@ -1,0 +1,3 @@
+# Trendshift 趋势项目种子，每行一个 GitHub 仓库链接。
+https://github.com/khoj-ai/khoj
+https://github.com/stanford-oval/storm

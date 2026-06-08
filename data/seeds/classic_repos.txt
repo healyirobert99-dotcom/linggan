@@ -1,0 +1,11 @@
+# 长期经典项目池。新发现不足时进入“经典补课”，每行一个 GitHub 仓库链接。
+https://github.com/langgenius/dify
+https://github.com/open-webui/open-webui
+https://github.com/flowiseai/flowise
+https://github.com/langflow-ai/langflow
+https://github.com/mendableai/firecrawl
+https://github.com/excalidraw/excalidraw
+https://github.com/AppFlowy-IO/AppFlowy
+https://github.com/immich-app/immich
+https://github.com/n8n-io/n8n
+https://github.com/actualbudget/actual

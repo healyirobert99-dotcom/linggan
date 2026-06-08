@@ -1,0 +1,16 @@
+# Selfh.st / 自托管产品型应用候选，每行一个 GitHub 仓库链接。
+https://github.com/paperless-ngx/paperless-ngx
+https://github.com/go-vikunja/vikunja
+https://github.com/usememos/memos
+https://github.com/linkwarden/linkwarden
+https://github.com/hoarder-app/hoarder
+https://github.com/wallabag/wallabag
+https://github.com/mealie-recipes/mealie
+https://github.com/photoprism/photoprism
+https://github.com/gristlabs/grist-core
+https://github.com/Snipe/snipe-it
+https://github.com/home-assistant/core
+https://github.com/navidrome/navidrome
+https://github.com/binwiederhier/ntfy
+https://github.com/gotify/server
+https://github.com/filebrowser/filebrowser

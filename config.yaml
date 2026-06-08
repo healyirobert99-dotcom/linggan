@@ -1,0 +1,127 @@
+github:
+  token: ""
+  per_page: 20
+  max_raw_candidates: 120
+  max_filtered_candidates: 30
+  max_llm_candidates: 15
+  max_search_keywords_per_category: 5
+  search_delay_seconds: 3
+  search_wait_on_limit: true
+  search_max_retries: 5
+
+mode_presets:
+  fast:
+    max_raw_candidates: 40
+    max_filtered_candidates: 12
+    max_llm_candidates: 5
+  normal:
+    max_raw_candidates: 80
+    max_filtered_candidates: 30
+    max_llm_candidates: 12
+  deep:
+    max_raw_candidates: 150
+    max_filtered_candidates: 40
+    max_llm_candidates: 15
+
+cache:
+  readme_ttl_days: 7
+  llm_ttl_days: 7
+
+llm:
+  provider: "openai_compatible"
+  api_key: ""
+  base_url: ""
+  model: ""
+  max_readme_chars: 12000
+
+recommendation:
+  max_projects: 12
+  focus_limit: 3
+  inspiration_limit: 7
+  finance_limit: 2
+  classic_limit: 2
+  report_browse_limit: 12
+  hot_ratio: 0.5
+  potential_ratio: 0.5
+  min_rule_score: 60
+  min_final_score: 70
+
+dedup:
+  exclude_recent_days: 30
+  unselected_penalty_days: 7
+
+reports:
+  generate_html: true
+
+runtime:
+  debug_mode: false
+
+sources:
+  github_search:
+    enabled: true
+    weight: 35
+  github_trending:
+    enabled: true
+    weight: 10
+  trendshift:
+    enabled: true
+    weight: 20
+  openalternative:
+    enabled: true
+    weight: 20
+  hackernews_showhn:
+    enabled: true
+    weight: 15
+  selfhst_apps:
+    enabled: true
+    weight: 18
+  awesome_lists:
+    enabled: true
+    weight: 10
+  bestofjs:
+    enabled: true
+    weight: 10
+  libhunt:
+    enabled: false
+    weight: 10
+  producthunt:
+    enabled: true
+    weight: 12
+  finance_repos:
+    enabled: true
+    weight: 12
+  gitlab:
+    enabled: false
+    weight: 5
+  codeberg:
+    enabled: false
+    weight: 5
+  sourceforge:
+    enabled: false
+    weight: 5
+  gitee:
+    enabled: false
+    weight: 5
+  reddit:
+    enabled: false
+    weight: 5
+
+preferences:
+  - name: "AI Agent 与工作流工具"
+    weight: 20
+    keywords: ["ai assistant", "personal ai assistant", "browser agent", "ai workflow", "local ai assistant"]
+  - name: "创意型小工具"
+    weight: 30
+    keywords: ["browser extension", "personal productivity", "personal dashboard", "ai tool", "side project", "indie app", "bookmark manager", "rss reader", "newsletter", "summarizer"]
+  - name: "股票投资与信息分析"
+    weight: 20
+    keywords: ["financial dashboard", "portfolio tracker", "earnings transcript", "earnings call", "SEC filings", "annual report", "financial statement", "stock screener", "stock dashboard", "market news", "financial news", "investment research", "research report", "stock data visualization", "fundamental analysis", "company filings", "openbb", "akshare", "tushare", "yfinance"]
+  - name: "AI 学习与知识管理"
+    weight: 20
+    keywords: ["chat with documents", "document qa", "knowledge base", "ai notes", "prompt library", "llm eval", "research assistant", "paper reader"]
+  - name: "自动化办公与文档处理"
+    weight: 10
+    keywords: ["document automation", "pdf extraction", "ocr tool", "excel automation", "file processing"]
+
+negative_keywords: ["crypto token", "erc20", "nft marketplace", "airdrop", "mining pool", "pump and dump", "casino", "betting", "gambling", "malware", "phishing"]
+investment_risk_keywords: ["trading bot", "auto trading", "crypto trader", "forex bot", "profit guarantee", "guaranteed return", "win rate marketing", "pump signal", "signal group", "paid signal", "trading signals", "copy trading", "live trading signal", "high frequency trading", "buy signal", "sell signal", "ai stock prediction with trading advice", "跟单", "实盘收益诱导", "买卖点承诺", "自动下单工具", "稳赚"]

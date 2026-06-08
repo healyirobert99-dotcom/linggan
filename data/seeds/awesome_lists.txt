@@ -1,0 +1,13 @@
+# 人工策展清单候选。这里放清单中适合用户浏览/改造的产品型仓库，而不是 awesome 清单仓库本身。
+https://github.com/AppFlowy-IO/AppFlowy
+https://github.com/excalidraw/excalidraw
+https://github.com/actualbudget/actual
+https://github.com/immich-app/immich
+https://github.com/laurent22/joplin
+https://github.com/outline/outline
+https://github.com/documenso/documenso
+https://github.com/twentyhq/twenty
+https://github.com/n8n-io/n8n
+https://github.com/makeplane/plane
+https://github.com/formbricks/formbricks
+https://github.com/calcom/cal.com
